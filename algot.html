@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allied Group of Translators (ALGOT)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="algot.css" />
+  <script src="algot.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo" data-page-target="home">
+        <div class="logo-badge">AL</div>
+        <div class="logo-text">
+          <span>ALGOT</span>
+          <small>Bridging Languages, Connecting Communities</small>
+        </div>
+      </a>
+      <button
+        type="button"
+        class="hamburger-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-btn active" data-page-target="home">Home</a></li>
+          <li><a href="#vision-mission" class="nav-btn" data-page-target="vision-mission">Vision, Mission and Objectives</a></li>
+          <li><a href="#languages" class="nav-btn" data-page-target="languages">Languages</a></li>
+          <li><a href="#services" class="nav-btn" data-page-target="services">Our Services</a></li>
+          <li><a href="#team" class="nav-btn" data-page-target="team">ALGOT Team</a></li>
+          <li><a href="#governance" class="nav-btn" data-page-target="governance">Roles</a></li>
+          <li><a href="#contact" class="nav-btn" data-page-target="contact">Contact Information</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="page-home" class="page-view active-page">
+    <div id="home" class="hero">
+      <div class="hero-inner">
+        <div class="pill-tag">Bridging Languages, Connecting Communities</div>
+        <h1>Allied Group of Translators <span>(ALGOT)</span></h1>
+        <p>
+          A professional membership association in Uganda uniting translators, interpreters and language professionals to deliver accurate document translation and language services.
+        </p>
+        <div class="hero-buttons">
+          <a href="#languages" class="btn-primary" data-page-target="languages">Explore Languages</a>
+          <a href="#team" class="btn-secondary" data-page-target="team">ALGOT Team</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section id="page-vision-mission" class="page-view">
+    <div class="section-header">
+      <span class="eyebrow">Guiding Pillars</span>
+      <h2>Vision, Mission and Objectives</h2>
+    </div>
+
+    <div class="cards-row vmo-row">
+      <div class="vmo-card">
+        <div class="vmo-card-header">
+          <span class="vmo-dot dot-sky"></span>
+          <h3>Vision</h3>
+        </div>
+        <div class="card-content">
+          <p>
+            To become a leading association of professional translators and interpreters promoting excellence, linguistic inclusion and effective communication across communities.
+          </p>
+        </div>
+      </div>
+
+      <div class="vmo-card">
+        <div class="vmo-card-header">
+          <span class="vmo-dot dot-mint"></span>
+          <h3>Mission</h3>
+        </div>
+        <div class="card-content">
+          <p>
+            To unite, empower and advance the interests of translators, interpreters and language professionals through capacity building, professional networking, quality service delivery and strategic partnerships.
+          </p>
+        </div>
+      </div>
+
+      <div class="vmo-card">
+        <div class="vmo-card-header">
+          <span class="vmo-dot dot-amber"></span>
+          <h3>Our Objectives</h3>
+        </div>
+        <div class="card-content">
+          <ul class="clean-list">
+            <li>Unite translators, interpreters, and language professionals under one association.</li>
+            <li>Promote high standards in translation, interpretation, transcription, and proofreading.</li>
+            <li>Preserve and develop indigenous languages and expand multilingual access to information.</li>
+            <li>Maintain a vetted translator database, ethical standards, quality assurance, and partnerships.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-languages" class="page-view">
+    <div class="section-header">
+      <span class="eyebrow">Core Translation Services</span>
+      <h2>Languages We Translate</h2>
+      <p>English serves as ALGOT's official administrative language but our document translation coverage is beyond only English.</p>
+    </div>
+
+    <div class="cards-row languages-row">
+      <div class="lang-card c-sky" data-lang="Luganda">
+        <div class="lang-icon">LG</div>
+        <h3>Luganda</h3>
+        <p>Document translation &amp; language services</p>
+      </div>
+
+      <div class="lang-card c-mint" data-lang="Lumasaba">
+        <div class="lang-icon">LM</div>
+        <h3>Lumasaba</h3>
+        <p>Document translation &amp; language services</p>
+      </div>
+
+      <div class="lang-card c-sun" data-lang="Lugwere">
+        <div class="lang-icon">LW</div>
+        <h3>Lugwere</h3>
+        <p>Document translation &amp; language services</p>
+      </div>
+
+      <div class="lang-card c-coral" data-lang="Ateso">
+        <div class="lang-icon">AT</div>
+        <h3>Ateso</h3>
+        <p>Document translation &amp; language services</p>
+      </div>
+
+      <div class="lang-card c-lavender" data-lang="Kumam">
+        <div class="lang-icon">KM</div>
+        <h3>Kumam</h3>
+        <p>Document translation &amp; language services</p>
+      </div>
+    </div>
+
+    <div id="language-status" class="lang-banner">
+      ALGOT translates documents into Luganda, Lumasaba, Lugwere, Ateso, and Kumam (Official administrative language: English).
+    </div>
+  </section>
+
+  <section id="page-services" class="page-view">
+    <div class="section-header">
+      <span class="eyebrow">What We Do</span>
+      <h2>Our Translation and Language Services</h2>
+      <p>
+        At ALGOT, we deliver accurate, culturally sensitive, and high-quality language solutions that help businesses and individuals communicate effectively across languages and markets.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card sc-sky">
+        <div class="service-badge">01</div>
+        <h3>Multilingual Translation</h3>
+        <p>Translate written content accurately from one language to another while preserving its original meaning, context, and tone.</p>
+      </div>
+
+      <div class="service-card sc-mint">
+        <div class="service-badge">02</div>
+        <h3>Proofreading and Editing</h3>
+        <p>Review and refine translated and original texts to ensure grammatical accuracy, clarity, consistency, and professionalism.</p>
+      </div>
+
+      <div class="service-card sc-sun">
+        <div class="service-badge">03</div>
+        <h3>Meaning and Tone Preservation</h3>
+        <p>Maintain the intended message, style, tone, and cultural nuances of every text throughout the translation process.</p>
+      </div>
+
+      <div class="service-card sc-coral">
+        <div class="service-badge">04</div>
+        <h3>Transcription Review and Revision</h3>
+        <p>Edit, proofread, and refine transcribed content to ensure accuracy, readability, and consistency.</p>
+      </div>
+
+      <div class="service-card sc-lavender">
+        <div class="service-badge">05</div>
+        <h3>Machine Translation Post-Editing</h3>
+        <p>Review and improve computer-generated translations to ensure natural expression, accuracy, and fluency.</p>
+      </div>
+
+      <div class="service-card sc-sky">
+        <div class="service-badge">06</div>
+        <h3>Terminology Research</h3>
+        <p>Research and verify technical, specialised, and industry-specific terminology to guarantee accurate and appropriate translations.</p>
+      </div>
+
+      <div class="service-card sc-mint">
+        <div class="service-badge">07</div>
+        <h3>Subtitle Translation and Editing</h3>
+        <p>Translate, proofread, and synchronise subtitles for presentations, films, documentaries, and other audiovisual content.</p>
+      </div>
+
+      <div class="service-card sc-sun">
+        <div class="service-badge">08</div>
+        <h3>Translation Technology</h3>
+        <p>Leverage online translation platforms, computer-assisted translation (CAT) tools, and other language technologies to enhance efficiency and quality.</p>
+      </div>
+
+      <div class="service-card sc-coral">
+        <div class="service-badge">09</div>
+        <h3>Expert Consultation</h3>
+        <p>Collaborate with industry specialists and subject-matter experts to ensure technical accuracy and contextual relevance.</p>
+      </div>
+
+      <div class="service-card sc-lavender">
+        <div class="service-badge">10</div>
+        <h3>Client Consultation and Project Management</h3>
+        <p>Engage with clients to understand their objectives, project requirements, and expectations, ensuring that every assignment meets agreed standards.</p>
+      </div>
+
+      <div class="service-card sc-sky">
+        <div class="service-badge">11</div>
+        <h3>Project Costing and Scheduling</h3>
+        <p>Provide clients with transparent project estimates, including anticipated costs, delivery timelines, and scope of work.</p>
+      </div>
+
+      <div class="service-card sc-mint">
+        <div class="service-badge">12</div>
+        <h3>Continuous Professional Development</h3>
+        <p>Stay informed about emerging translation technologies, industry trends, language tools, and best practices to continually improve service delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-team" class="page-view">
+    <div class="section-header">
+      <span class="eyebrow">Leadership &amp; Members</span>
+      <h2>ALGOT Team</h2>
+      <p>Meet the dedicated translators, interpreters, and coordinators driving ALGOT forward.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button type="button" class="filter-btn active" data-filter="all">All (7)</button>
+      <button type="button" class="filter-btn" data-filter="leadership">Leadership (2)</button>
+      <button type="button" class="filter-btn" data-filter="members">Members (5)</button>
+    </div>
+
+    <div class="team-directory">
+      <div class="directory-group" data-category-group="leadership">
+        <div class="directory-group-header header-sun">
+          <h3>Leadership</h3>
+          <span class="group-count">2</span>
+        </div>
+        <ul class="team-list">
+          <li class="team-row" data-group="leadership">
+            <div class="row-left">
+              <span class="row-index">01</span>
+              <div class="row-initials av-amber">ON</div>
+              <span class="row-name">Mr. Odeke Nathan Mackayi</span>
+            </div>
+            <span class="position-pill pill-coord">Co-ordinator</span>
+          </li>
+
+          <li class="team-row" data-group="leadership">
+            <div class="row-left">
+              <span class="row-index">02</span>
+              <div class="row-initials av-teal">NA</div>
+              <span class="row-name">Mrs. Nagudi Anna Mary</span>
+            </div>
+            <span class="position-pill pill-admin">Administrator</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="directory-group" data-category-group="members">
+        <div class="directory-group-header header-mint">
+          <h3>Translators &amp; Members</h3>
+          <span class="group-count">5</span>
+        </div>
+        <ul class="team-list">
+          <li class="team-row" data-group="members">
+            <div class="row-left">
+              <span class="row-index">01</span>
+              <div class="row-initials av-coral">IL</div>
+              <span class="row-name">Mrs. Isabirye Linda</span>
+            </div>
+            <span class="position-pill pill-member">Member</span>
+          </li>
+
+          <li class="team-row" data-group="members">
+            <div class="row-left">
+              <span class="row-index">02</span>
+              <div class="row-initials av-purple">ST</div>
+              <span class="row-name">Mr. Ssenyondo Tonny</span>
+            </div>
+            <span class="position-pill pill-member">Member</span>
+          </li>
+
+          <li class="team-row" data-group="members">
+            <div class="row-left">
+              <span class="row-index">03</span>
+              <div class="row-initials av-mint">AD</div>
+              <span class="row-name">Mr. Amorut Denis</span>
+            </div>
+            <span class="position-pill pill-member">Member</span>
+          </li>
+
+          <li class="team-row" data-group="members">
+            <div class="row-left">
+              <span class="row-index">04</span>
+              <div class="row-initials av-amber">MS</div>
+              <span class="row-name">Mr. Musoba Shaban</span>
+            </div>
+            <span class="position-pill pill-member">Member</span>
+          </li>
+
+          <li class="team-row" data-group="members">
+            <div class="row-left">
+              <span class="row-index">05</span>
+              <div class="row-initials av-teal">MA</div>
+              <span class="row-name">Mrs. Munyali Agnes</span>
+            </div>
+            <span class="position-pill pill-member">Member</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-governance" class="page-view">
+    <div class="section-header">
+      <span class="eyebrow">Association Structure</span>
+      <h2>ALGOT Roles and Key Responsibilities</h2>
+      <p>Clear responsibilities supporting ALGOT's leadership, administration, and professional language services.</p>
+    </div>
+
+    <div class="cards-row governance-row">
+      <div class="gov-card">
+        <h3><span class="vmo-dot dot-amber"></span> 1. Co-ordinator</h3>
+        <div class="card-content">
+          <ul class="clean-list">
+            <li>Provides leadership and oversees ALGOT's activities and strategic direction.</li>
+            <li>Coordinates translation projects and quality assurance.</li>
+            <li>Manages partnerships, community outreach, and stakeholder engagement.</li>
+            <li>Represents ALGOT in official engagements and collaborations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gov-card">
+        <h3><span class="vmo-dot dot-sky"></span> 2. Administrator</h3>
+        <div class="card-content">
+          <ul class="clean-list">
+            <li>Manages official communication, correspondence, and scheduling.</li>
+            <li>Maintains association records, membership directories, and translator databases.</li>
+            <li>Handles client inquiries and coordinates translation requests.</li>
+            <li>Provides administrative support for ALGOT's daily operations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="gov-card gov-card-wide">
+        <h3><span class="vmo-dot dot-mint"></span> 3. Member Roles</h3>
+        <div class="card-content">
+          <p class="gov-intro">
+            Supports ALGOT's professional objectives through active participation, collaboration, and the provision of quality language services.
+          </p>
+          <ul class="clean-list member-roles-list">
+            <li>Provide professional translation, interpretation, and related language services.</li>
+            <li>Uphold professional ethics, confidentiality, and quality standards.</li>
+            <li>Participate in ALGOT activities, meetings, and professional development.</li>
+            <li>Support the association's growth, visibility, and community outreach.</li>
+            <li>Responds promptly to translation and interpretation assignments referred through ALGOT.</li>
+            <li>Submits completed assignments within agreed timelines and quality requirements.</li>
+            <li>Provides feedback and contributes to improving ALGOT's services and professional standards.</li>
+            <li>Shares relevant professional knowledge, resources, and opportunities with fellow members.</li>
+            <li>Supports community outreach and initiatives that promote language access and multilingual communication.</li>
+            <li>Keeps personal professional profiles, qualifications, language combinations, and contact details updated.</li>
+            <li>Promotes ALGOT's mission, values, and visibility within the language services industry.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="shared-responsibility-banner">
+      <h3>Shared Responsibility</h3>
+      <p>
+        All Co-ordinators, Administrators, and Members are expected to uphold ALGOT's values, protect its reputation, maintain confidentiality, and contribute to the growth and sustainability of the association.
+      </p>
+    </div>
+  </section>
+
+  <section id="page-contact" class="page-view">
+    <div class="section-header">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Contact Information and Address</h2>
+      <p>Reach out to us on algot57@gmail.com for translation inquiries, partnerships, or membership information.</p>
+    </div>
+
+    <div class="cards-row contact-row">
+      <div class="contact-card">
+        <div class="vmo-card-header">
+          <span class="vmo-dot dot-sky"></span>
+          <h3>Email Addresses</h3>
+        </div>
+        <div class="card-content contact-items">
+          <div class="contact-item">
+            <span class="contact-label">Reach Out To Us</span>
+            <a href="mailto:algot57@gmail.com" class="contact-link">algot57@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Alternative Email</span>
+            <a href="mailto:marianne70@gmail.com" class="contact-link">marianne70@gmail.com</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="vmo-card-header">
+          <span class="vmo-dot dot-mint"></span>
+          <h3>Phone Contacts</h3>
+        </div>
+        <div class="card-content contact-items">
+          <div class="contact-item">
+            <span class="contact-label">Co-ordinator</span>
+            <a href="tel:+256779066455" class="contact-link">+256 779 066455</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Administrator</span>
+            <a href="tel:+256779110755" class="contact-link">+256 779 110755</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div class="vmo-card-header">
+          <span class="vmo-dot dot-amber"></span>
+          <h3>Physical &amp; Postal Address</h3>
+        </div>
+        <div class="card-content contact-items">
+          <div class="contact-item">
+            <span class="contact-label">Address</span>
+            <p class="contact-address">
+              Mbale Regional Referral Hospital and Teaching Complex<br />
+              P.O. Box 1966<br />
+              Mbale, Uganda
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h4>Allied Group of Translators (ALGOT)</h4>
+    <p>Bridging Languages, Connecting Communities — Uganda</p>
+    <div class="footer-langs">
+      <span>Luganda</span>
+      <span>Lumasaba</span>
+      <span>Lugwere</span>
+      <span>Ateso</span>
+      <span>Kumam</span>
+    </div>
+  </footer>
+</body>
+</html>
